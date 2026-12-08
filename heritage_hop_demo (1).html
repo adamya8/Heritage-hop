@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritage Hop | Garh Virasat</title>
+<style>
+:root{--pine:#173f35;--pine2:#245849;--saffron:#d58b35;--cream:#fbf6ec;--ink:#24332d;--muted:#68766e;--line:#e7dfd1;--white:#fff;--rose:#a94d3d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+header{background:var(--pine);color:white;position:sticky;top:0;z-index:20;box-shadow:0 3px 16px #102a2233}
+.nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:1.35rem;font-weight:800;letter-spacing:.4px}.brand span{color:#f0bd72}.tagline{font-size:.73rem;color:#e9d7b9;letter-spacing:2px;text-transform:uppercase}
+nav{display:flex;gap:17px;flex-wrap:wrap;justify-content:flex-end}nav a{color:#f8f3e9;text-decoration:none;font-size:.88rem}nav a:hover{color:#f0bd72}
+.hero{min-height:490px;padding:76px 22px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#102f28ee,#173f35c9 55%,#173f3540),url('https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-inner{max-width:1180px;margin:auto;width:100%}.eyebrow{color:#f0bd72;text-transform:uppercase;letter-spacing:3px;font-size:.8rem;font-weight:bold}
+h1{font-size:clamp(2.7rem,6vw,5.3rem);line-height:1.02;margin:14px 0}.hero p{max-width:620px;font-size:1.12rem;color:#f2eee6}
+.btn{display:inline-block;border:0;border-radius:7px;padding:12px 18px;background:var(--saffron);color:#1e2d26;text-decoration:none;font-weight:700;cursor:pointer}.btn.secondary{background:transparent;border:1px solid #d9c7a7;color:white}.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.wrap{max-width:1180px;margin:auto;padding:64px 22px}.section-head{max-width:720px;margin-bottom:28px}.section-head .eyebrow{color:var(--rose)}h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;margin:8px 0 12px;color:var(--pine)}.lead{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 8px 24px #24332d0a}.card img{width:100%;height:190px;object-fit:cover;display:block}.card-body{padding:18px}.card h3{margin:0 0 7px;color:var(--pine)}.card p{margin:0 0 12px;color:var(--muted);font-size:.94rem}.pill{display:inline-block;padding:4px 9px;border-radius:20px;background:#f5ead8;color:#79501f;font-size:.75rem;font-weight:bold;margin-bottom:9px}
+.strip{background:#eae2d2}.split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.feature-list{padding:0;list-style:none}.feature-list li{padding:11px 0;border-bottom:1px solid var(--line)}.feature-list li:before{content:"✓";color:var(--saffron);font-weight:bold;margin-right:10px}
+.searchbox{display:flex;gap:10px;max-width:650px;margin:24px 0}.searchbox input,.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #d8d0c2;border-radius:7px;background:white;font:inherit}.searchbox input{flex:1}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 25px}.filter{border:1px solid #cfc4b2;background:white;padding:8px 13px;border-radius:20px;cursor:pointer}.filter.active{background:var(--pine);color:white;border-color:var(--pine)}
+.info-band{background:var(--pine);color:white;border-radius:15px;padding:28px;display:flex;justify-content:space-between;gap:25px;align-items:center}.info-band h2{color:white}.info-band p{color:#e4e9e3;max-width:650px}
+form{background:white;border:1px solid var(--line);padding:22px;border-radius:13px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;font-size:.85rem;font-weight:bold;margin-bottom:6px}.field.full{grid-column:1/-1}.field textarea{min-height:90px;resize:vertical}
+.points{background:#f2e6d2;border-radius:13px;padding:24px}.points strong{font-size:2.5rem;color:var(--pine)}.code-row{display:flex;gap:10px;max-width:500px}.code-row input{flex:1;min-width:0;padding:12px;border:1px solid #d8d0c2;border-radius:7px;font:inherit}
+footer{background:#102f28;color:#e7e8df;padding:35px 22px;text-align:center}footer strong{color:#f0bd72}.small{font-size:.82rem;color:var(--muted)}.notice{padding:13px;background:#fff7e8;border-left:4px solid var(--saffron);border-radius:5px;color:#614b2b;font-size:.88rem;margin-top:15px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.nav{align-items:flex-start;flex-direction:column}nav{justify-content:flex-start}.split{grid-template-columns:1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.hero{min-height:430px;padding:55px 18px}.wrap{padding:48px 18px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.info-band{align-items:flex-start;flex-direction:column}.searchbox,.code-row{flex-direction:column}.nav{padding:12px 18px}nav{gap:11px}nav a{font-size:.8rem}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div><div class="brand">HERITAGE <span>HOP</span></div><div class="tagline">Garh Virasat · Local to Global</div></div>
+  <nav>
+    <a href="#destinations">Places</a><a href="#stays">Homestays</a><a href="#experiences">Experiences</a><a href="#food">Food</a><a href="#artisans">Artisans</a><a href="#booking">Bookings</a><a href="#rewards">Rewards</a>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="hero-inner">
+  <div class="eyebrow">Discover Uttarakhand beyond the usual routes</div>
+  <h1>Travel local.<br>Keep heritage alive.</h1>
+  <p>Explore the Panch Kedar region through local homestays, guides, traditional food, artisans, workshops and trails — with community-led experiences and budget-friendly choices.</p>
+  <a class="btn" href="#destinations">Explore Garh Virasat</a>
+  <a class="btn secondary" href="#booking" style="margin-left:8px">Plan your trip</a>
+</div></section>
+
+<section class="wrap" id="destinations">
+ <div class="section-head"><div class="eyebrow">Your journey starts here</div><h2>Explore the Panch Kedar circuit</h2><p class="lead">Scan a Heritage Hop QR code at a destination or search here to discover local experiences around you.</p></div>
+ <div class="searchbox"><input id="placeSearch" type="search" placeholder="Search a place or experience…"><button class="btn" onclick="searchPlaces()">Search</button></div>
+ <div class="grid" id="placeGrid">
+  <article class="card place-card" data-search="Kedarnath temple trek heritage"><img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Kedarnath_Temple_in_Uttarakhand%2C_India%2C_by_Yogabrata_Chakraborty.jpg" alt="Kedarnath Temple in Uttarakhand"><div class="card-body"><span class="pill">Panch Kedar</span><h3>Kedarnath</h3><p>A revered Himalayan pilgrimage destination. Find route information, local guidance and nearby community experiences.</p><a href="#booking">Plan a visit →</a></div></article>
+  <article class="card place-card" data-search="Tungnath Chandrashila trek temple"><img src="https://i0.wp.com/www.humansofuttarakhand.com/wp-content/uploads/2020/09/Tungnath-Temple.jpg" alt="Tungnath Temple in Uttarakhand"><div class="card-body"><span class="pill">Panch Kedar</span><h3>Tungnath & Chandrashila</h3><p>Discover the high-altitude temple trail, local guides and responsible trekking options.</p><a href="#trails">Explore trails →</a></div></article>
+  <article class="card place-card" data-search="Rudranath temple forest trek"><img src="https://imgeng.jagran.com/images/2025/07/15/template/image/Rudranath-Temple-1752578272029.jpg" alt="Rudranath Temple in Uttarakhand"><div class="card-body"><span class="pill">Panch Kedar</span><h3>Rudranath</h3><p>Explore a beautiful forest pilgrimage route and learn about local traditions and nature.</p><a href="#experiences">Local experiences →</a></div></article>
+  <article class="card place-card" data-search="Madhyamaheshwar temple village"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Madhyamaheshwar_Temple%2C_Uttarakhand.JPG" alt="Madhyamaheshwar Temple in Uttarakhand"><div class="card-body"><span class="pill">Panch Kedar</span><h3>Madhyamaheshwar</h3><p>Find village stays, route information and locally hosted cultural experiences.</p><a href="#stays">Find a homestay →</a></div></article>
+  <article class="card place-card" data-search="Kalpeshwar Urgam valley village"><img src="https://trekthehimalayas.com/images/HomePageImages/Desktop/e064fe8f-d88c-45ec-8488-c5bba4ae0d1c_kalpeshwar.webp" alt="Kalpeshwar Temple cave entrance in Uttarakhand"><div class="card-body"><span class="pill">Panch Kedar</span><h3>Kalpeshwar & Urgam Valley</h3><p>Connect with local hosts, traditional food and village crafts in the Urgam region.</p><a href="#artisans">Meet local makers →</a></div></article>
+  <article class="card place-card" data-search="Guptkashi Ukhimath gateway local culture"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Mountain landscape"><div class="card-body"><span class="pill">Gateway towns</span><h3>Guptkashi & Ukhimath</h3><p>Use these gateway towns to plan transport, local stays and nearby cultural visits.</p><a href="#booking">Ask for options →</a></div></article>
+ </div>
+ <p id="noResults" class="small" style="display:none">No matching places found. Try another search.</p>
+</section>
+
+<section class="strip"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Scan · Discover · Support</div><h2>One QR code. A more local journey.</h2><p class="lead">Our destination QR codes connect visitors to a mobile-friendly page with verified local information, nearby services, contact details, booking links and community experiences.</p></div>
+ <div class="grid">
+  <article class="card"><div class="card-body"><span class="pill">Discover</span><h3>Local information</h3><p>Learn about the destination, its history, traditions, routes and responsible visitor guidance.</p></div></article>
+  <article class="card"><div class="card-body"><span class="pill">Connect</span><h3>Nearby community</h3><p>Find local homestays, guides, workshops, food experiences and artisan contacts.</p></div></article>
+  <article class="card"><div class="card-body"><span class="pill">Support</span><h3>Book local</h3><p>Compare budget-friendly options and connect with participating local providers.</p></div></article>
+ </div>
+ <p class="small" style="margin-top:16px">QR codes can be placed at participating heritage sites, visitor information points and partner ticket-booking pages.</p>
+</div></section>
+
+<section class="wrap" id="stays">
+ <div class="section-head"><div class="eyebrow">Stay with the community</div><h2>Local homestays & budget stays</h2><p class="lead">Find welcoming local accommodation and contact hosts directly to ask about availability, facilities and prices.</p></div>
+ <div class="grid">
+  <article class="card"><img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=900&q=80" alt="Mountain cottage"><div class="card-body"><h3>Village homestays</h3><p>Experience everyday village life and local hospitality.</p><span class="small">Sample listing · Add verified host details</span></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=900&q=80" alt="Cozy guest room"><div class="card-body"><h3>Guest rooms & lodges</h3><p>Compare simple stays suited to different travel budgets.</p><span class="small">Sample listing · Confirm rates before booking</span></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=80" alt="Cabin in nature"><div class="card-body"><h3>Family-run stays</h3><p>Support small local businesses and learn about the region.</p><span class="small">Sample listing · Host onboarding required</span></div></article>
+ </div>
+</section>
+
+<section class="strip" id="experiences"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Meet the people behind the place</div><h2>Guides, workshops & local experiences</h2><p class="lead">Book a local guide or join a community-hosted activity to understand the region beyond sightseeing.</p></div>
+ <div class="grid">
+  <article class="card"><img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=900&q=80" alt="Hikers walking in mountains"><div class="card-body"><span class="pill">Local guides</span><h3>Book a local guide</h3><p>Connect with trained, locally registered guides for route support and cultural interpretation.</p><a href="#booking">Request a guide →</a></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="Hands making a craft"><div class="card-body"><span class="pill">Workshops</span><h3>Learn a local craft</h3><p>Discover weaving, folk art, woodcraft and other workshops offered by local makers.</p><a href="#booking">Find a workshop →</a></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="Starry mountain sky"><div class="card-body"><span class="pill">Culture</span><h3>Stories & traditions</h3><p>Explore local stories, festivals, music, customs and heritage with community voices.</p><a href="#culture">Discover culture →</a></div></article>
+ </div>
+</div></section>
+
+<section class="wrap" id="food">
+ <div class="section-head"><div class="eyebrow">Taste the mountains</div><h2>Local food & flavours</h2><p class="lead">Find regional dishes and small eateries, with clear information about location, ingredients and availability.</p></div>
+ <div class="grid">
+  <article class="card"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Traditional meal"><div class="card-body"><h3>Traditional Garhwali meals</h3><p>Discover seasonal home-style meals and local ingredients.</p></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80" alt="Freshly prepared food"><div class="card-body"><h3>Local cafés & eateries</h3><p>Explore small food businesses and locally recommended stops.</p></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80" alt="Fresh local ingredients"><div class="card-body"><h3>Regional ingredients</h3><p>Learn about local grains, pulses, herbs and food traditions.</p></div></article>
+ </div>
+</section>
+
+<section class="strip" id="artisans"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Take home a story</div><h2>Artisans & handmade treasures</h2><p class="lead">Help local creators reach more visitors and wider markets. Each artisan profile can include their story, products, contact and purchase options.</p></div>
+ <div class="grid">
+  <article class="card"><img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="Handmade craft"><div class="card-body"><h3>Handmade crafts</h3><p>Showcase locally made objects and the people who create them.</p><span class="small">Artisan profile · Product catalogue to be added</span></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=900&q=80" alt="Textile craft"><div class="card-body"><h3>Textiles & traditional art</h3><p>Discover regional patterns, materials and creative traditions.</p><span class="small">Artisan profile · Verify maker and origin</span></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=80" alt="Artisan pottery"><div class="card-body"><h3>Local keepsakes</h3><p>Buy thoughtfully and support fair earnings for local makers.</p><span class="small">Artisan profile · Add seller contact</span></div></article>
+ </div>
+</div></section>
+
+<section class="wrap" id="culture"><div class="split">
+ <div><div class="eyebrow">Garh Virasat</div><h2>Culture, stories & heritage</h2><p class="lead">A place to preserve and share the living heritage of Uttarakhand — folk music, festivals, architecture, local legends, customs and community knowledge.</p><ul class="feature-list"><li>Local festival and event calendar</li><li>Stories shared by residents and cultural practitioners</li><li>Responsible visitor guidance at sacred and heritage sites</li><li>Audio, photo and short-video heritage guides</li></ul></div>
+ <div class="card"><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=80" alt="Mountain landscape and nature"><div class="card-body"><h3>Respect the place you visit</h3><p>Travel responsibly: respect local customs, avoid littering, ask before photographing people and sacred spaces, and support community businesses.</p></div></div>
+</div></section>
+
+<section class="strip" id="trails"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">For explorers & riders</div><h2>Trails, treks & rider support</h2><p class="lead">Useful information for visitors exploring on foot or travelling through Uttarakhand on motorcycles.</p></div>
+ <div class="grid">
+  <article class="card"><img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=80" alt="Mountain trekking trail"><div class="card-body"><h3>Walking & trekking trails</h3><p>Route overview, difficulty guidance, local guide contacts and seasonal advisories.</p></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80" alt="Motorcycle on a scenic road"><div class="card-body"><h3>Rider assistance</h3><p>Help riders find verified local mechanics, fuel stops, repair support, stays and emergency contacts.</p></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=80" alt="Scenic mountain road"><div class="card-body"><h3>Travel information</h3><p>Check road and weather advisories from official sources before starting a journey.</p></div></article>
+ </div>
+</div></section>
+
+<section class="wrap" id="booking"><div class="section-head"><div class="eyebrow">Plan with local partners</div><h2>Booking & trip enquiry</h2><p class="lead">Send an enquiry for a homestay, local guide, workshop or food experience. This demo form shows how the website could collect requests.</p></div>
+ <div class="split">
+  <form id="bookingForm">
+   <div class="form-grid">
+    <div class="field"><label for="visitor">Your name</label><input id="visitor" required placeholder="Enter your name"></div>
+    <div class="field"><label for="email">Email or phone</label><input id="email" required placeholder="Your contact details"></div>
+    <div class="field"><label for="destination">Destination</label><select id="destination"><option>Kedarnath</option><option>Tungnath & Chandrashila</option><option>Rudranath</option><option>Madhyamaheshwar</option><option>Kalpeshwar & Urgam Valley</option><option>Guptkashi & Ukhimath</option></select></div>
+    <div class="field"><label for="service">I am interested in</label><select id="service"><option>Homestay</option><option>Local guide</option><option>Workshop</option><option>Local food experience</option><option>Artisan product</option><option>Rider assistance</option><option>Custom itinerary</option></select></div>
+    <div class="field"><label for="date">Preferred date</label><input id="date" type="date"></div>
+    <div class="field"><label for="budget">Approximate budget (₹)</label><input id="budget" type="number" min="0" placeholder="Your budget"></div>
+    <div class="field full"><label for="details">Additional details</label><textarea id="details" placeholder="Number of people, preferences or questions"></textarea></div>
+    <div class="field full"><button class="btn" type="submit">Submit enquiry</button><p id="formMessage" class="small" aria-live="polite"></p></div>
+   </div>
+  </form>
+  <div><h3 style="color:var(--pine)">A simple, transparent process</h3><ul class="feature-list"><li>Choose the destination and service you need</li><li>Compare options and confirm details with the provider</li><li>Book through the platform or an approved partner link</li><li>Receive trip information and local contact details</li></ul><div class="notice">Prototype notice: this enquiry form does not send data or make a real reservation. A live version needs a secure backend, verified providers and payment/booking integration.</div></div>
+ </div>
+</section>
+
+<section class="strip" id="rewards"><div class="wrap split">
+ <div><div class="eyebrow">Shop local · Earn points · Travel again</div><h2>Heritage Hop rewards</h2><p class="lead">Visitors can earn digital points through eligible bookings and purchases from participating local vendors. Points can later be redeemed for offers on partner experiences, subject to programme rules.</p><ul class="feature-list"><li>Earn points on eligible platform bookings</li><li>Scan a scratch code on participating artisan products</li><li>Redeem points for partner discounts on future trips</li><li>Encourage repeat visits and support local businesses</li></ul></div>
+ <div class="points"><span class="pill">Demo rewards wallet</span><div><strong id="pointsTotal">120</strong> <b>points</b></div><p class="small">Sample points balance for presentation only.</p><label for="scratchCode"><b>Enter a sample scratch code</b></label><div class="code-row" style="margin-top:8px"><input id="scratchCode" placeholder="e.g. GARH100"><button class="btn" onclick="redeemCode()">Redeem</button></div><p id="rewardMessage" class="small" aria-live="polite"></p></div>
+</div></section>
+
+<section class="wrap"><div class="info-band"><div><div class="eyebrow">Local to global</div><h2>Rooted in Uttarakhand. Ready for the world.</h2><p>We begin with the Panch Kedar circuit, build trusted partnerships with local communities, and gradually expand to more regions of Uttarakhand and other heritage destinations.</p></div><a class="btn" href="#booking">Partner with us</a></div></section>
+
+<footer><div class="brand">HERITAGE <span>HOP</span></div><p><strong>Garh Virasat</strong> — Discover the place. Meet its people. Keep its heritage alive.</p><p class="small" style="color:#c4d0c8">A student startup concept for heritage tourism and community-led local growth.</p></footer>
+
+<script>
+function searchPlaces(){
+ const q=document.getElementById('placeSearch').value.trim().toLowerCase();
+ let count=0;
+ document.querySelectorAll('.place-card').forEach(card=>{
+  const match=card.dataset.search.toLowerCase().includes(q)||card.innerText.toLowerCase().includes(q);
+  card.style.display=match?'':'none'; if(match) count++;
+ });
+ document.getElementById('noResults').style.display=count?'none':'block';
+}
+document.getElementById('placeSearch').addEventListener('keydown',e=>{if(e.key==='Enter')searchPlaces()});
+document.getElementById('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ document.getElementById('formMessage').textContent='Demo enquiry captured on this page only. Connect a backend to receive real enquiries.';
+});
+function redeemCode(){
+ const input=document.getElementById('scratchCode');
+ const msg=document.getElementById('rewardMessage');
+ const code=input.value.trim().toUpperCase();
+ if(!code){msg.textContent='Please enter a code.';return;}
+ if(code==='GARH100'){
+  document.getElementById('pointsTotal').textContent=Number(document.getElementById('pointsTotal').textContent)+100;
+  msg.textContent='Success! 100 demo points added to your sample wallet.';
+  input.value='';
+ }else{msg.textContent='This is a demo. Try the sample code GARH100.';}
+}
+</script>
+</body>
+</html>
